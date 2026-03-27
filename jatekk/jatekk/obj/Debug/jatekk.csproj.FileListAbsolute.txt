@@ -1,0 +1,7 @@
+Z:\11.E\informatika és távközlés\jatekk\jatekk\bin\Debug\jatekk.exe.config
+Z:\11.E\informatika és távközlés\jatekk\jatekk\bin\Debug\jatekk.exe
+Z:\11.E\informatika és távközlés\jatekk\jatekk\bin\Debug\jatekk.pdb
+Z:\11.E\informatika és távközlés\jatekk\jatekk\obj\Debug\jatekk.csproj.AssemblyReference.cache
+Z:\11.E\informatika és távközlés\jatekk\jatekk\obj\Debug\jatekk.csproj.CoreCompileInputs.cache
+Z:\11.E\informatika és távközlés\jatekk\jatekk\obj\Debug\jatekk.exe
+Z:\11.E\informatika és távközlés\jatekk\jatekk\obj\Debug\jatekk.pdb
